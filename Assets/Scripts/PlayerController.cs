@@ -22,10 +22,10 @@ public class PlayerController : MonoBehaviour
         moveInput = moveAction.ReadValue<Vector2>();
         transform.Translate(Vector3.right * moveInput.x * Time.deltaTime * speed);
         if(transform.position.x < -xrange){
-            transform.position = new Vector3(-10 , transform.position.y , transform.position.z);
+            transform.position = new Vector3(-9 , transform.position.y , transform.position.z);
         }
         if(transform.position.x > xrange){
-            transform.position = new Vector3(10 , transform.position.y , transform.position.z);
+            transform.position = new Vector3(9 , transform.position.y , transform.position.z);
         }
         if(fireAction.triggered){
             Instantiate(projectilePrefab,transform.position,projectilePrefab.transform.rotation);

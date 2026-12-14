@@ -18,6 +18,7 @@ public class DestroyOutOfBounds : MonoBehaviour
         }
         else if(transform.position.z > lowerbound){
             Destroy(gameObject);
+            Debug.Log("game over");
         }
     }
 }
